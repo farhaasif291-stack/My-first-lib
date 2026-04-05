@@ -1,0 +1,10 @@
+body{
+  color: navy;
+  background-color: gold;
+  border: solid 7px;
+  border-radius: 5px;
+}
+
+html{
+  border: solid 9px;
+}
